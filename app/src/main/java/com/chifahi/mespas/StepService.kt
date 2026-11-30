@@ -89,7 +89,7 @@ class StepService : Service(), SensorEventListener {
             )
             val pct = if (goal > 0) (steps * 100 / goal) else 0
             return Notification.Builder(context, CHANNEL)
-                .setSmallIcon(R.drawable.ic_pas)
+                .setSmallIcon(R.drawable.ic_notif)
                 .setContentTitle("$steps pas aujourd'hui")
                 .setContentText("Objectif : $goal pas ($pct %)")
                 .setOngoing(true)
